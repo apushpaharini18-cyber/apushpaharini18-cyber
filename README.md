@@ -1,4 +1,4 @@
-![Emerald Header](https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=200&section=header&text=A PUSHPA%20HARINI&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
+![Emerald Header](https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=200&section=header&text=APUSHPA%20HARINI&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
 
 <div align="center">
 
