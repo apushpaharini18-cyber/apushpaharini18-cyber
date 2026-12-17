@@ -3,7 +3,7 @@
 <!--              EMERALD WOLF PROFILE HEADER              -->
 <!-- ===================================================== -->
 
-![Emerald Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:064E3B,100:10B981&height=200&section=header&text=APUSHPA%20HARINI&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
+![Emerald Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:064E3B,100:10B981&height=200&section=header&text=A%20PUSHPA%20HARINI&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
 
 <!-- ANIMATED EMERALD WOLF -->
 
