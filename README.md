@@ -1,14 +1,21 @@
 
+<!-- ============== EMERALD CYBERPUNK PROFILE ============== -->
 
-\<div align="center">
+<div align="center">
 
-# 🐺 ⚡ EMERALD CYBER WOLF ⚡
+<img src="https://capsule-render.vercel.app/api?type=rect&color=020604&height=8&section=header&reversal=true" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=1500&pause=400&color=00FF99&center=true&vCenter=true&width=750&lines=%F0%9F%90%BA+AWAKEN+THE+EMERALD+WOLF;%E2%9A%A1+ELECTRICAL+ENGINEERING+%7C+INNOVATION;%F0%9F%92%BB+EMBEDDED+SYSTEMS+%7C+IOT+%7C+C;%F0%9F%94%A5+BUILDING+THE+FUTURE+WITH+TECHNOLOGY](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=1500\&pause=400\&color=00FF99\&center=true\&vCenter=true\&width=750\&lines=%F0%9F%90%BA+AWAKEN+THE+EMERALD+WOLF;%E2%9A%A1+ELECTRICAL+ENGINEERING+%7C+INNOVATION;%F0%9F%92%BB+EMBEDDED+SYSTEMS+%7C+IOT+%7C+C;%F0%9F%94%A5+BUILDING+THE+FUTURE+WITH+TECHNOLOGY)" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=36&duration=2500&pause=1000&color=00FF66&center=true&vCenter=true&width=850&height=80&lines=A+PUSHPA+HARINI;ENGINEER+%7C+INNOVATOR+%7C+BUILDER"/>
 
-\<img src="[https://komarev.com/ghpvc/?username=apushpaharini18-cyber&color=00CC66&style=for-the-badge&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=apushpaharini18-cyber\&color=00CC66\&style=for-the-badge\&label=PROFILE+VIEWS)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=9AFFBD&center=true&vCenter=true&width=750&lines=ELECTRICAL+%26+ELECTRONICS+ENGINEERING;EMBEDDED+SYSTEMS+%7C+IOT+%7C+C+PROGRAMMING;BUILDING+INTELLIGENT+ENGINEERING+SOLUTIONS"/>
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=apushpaharini18-cyber&color=00FF66&style=for-the-badge&label=PROFILE+VISITORS"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF66&height=3&section=header" width="100%"/>
+
+</div>
 
 ---
 
@@ -16,65 +23,86 @@
 
 Hello! I'm **Apushpa Harini**, an Electrical and Electronics Engineering student passionate about technology and innovation.
 
-- 🎓 Third-year Electrical and Electronics Engineering student.
-- ⚡ Interested in electrical systems and automation.
-- 💻 Learning C Programming and Embedded C.
-- 🔌 Exploring ESP32, STM32 and microcontrollers.
-- 🤖 Interested in IoT, AI and smart engineering.
-- 🌏 Learning Japanese with a goal of JLPT N2.
+- 🎓 Third-year EEE student.
+- ⚡ Electrical systems and automation.
+- 💻 C Programming and Embedded C.
+- 🔌 ESP32, STM32 and microcontrollers.
+- 🤖 IoT, AI and smart engineering.
+- 🌏 Japanese learning – JLPT N2 goal.
 
-> 🐺 Think creatively. Build intelligently. Innovate continuously.
+> "Engineering the future, one innovation at a time."
 
 ---
 
-## ⚡ TECHNICAL SKILLS
+## ⚡ TECHNICAL ARSENAL
 
-### 💻 Programming Languages
+### 💻 Programming
 
+<div align="center">
 
-\
+<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark"/>
 
+<br/><br/>
 
-### 🔌 Embedded Systems & Hardware
+<img src="https://img.shields.io/badge/C-00FF66?style=for-the-badge&logo=c&logoColor=020604"/>
+<img src="https://img.shields.io/badge/C++-00CC77?style=for-the-badge&logo=cplusplus&logoColor=020604"/>
+<img src="https://img.shields.io/badge/Python-064E3B?style=for-the-badge&logo=python&logoColor=FFFFFF"/>
 
+</div>
 
+### 🔌 Embedded Systems
 
-\
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ESP32-00FF66?style=for-the-badge&logo=espressif&logoColor=020604"/>
+<img src="https://img.shields.io/badge/STM32-00CC77?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EMBEDDED_C-064E3B?style=for-the-badge"/>
+
+</div>
 
 ### 🛠️ Engineering Tools
 
+<div align="center">
 
+<img src="https://img.shields.io/badge/KiCad-00FF66?style=for-the-badge&logo=kicad&logoColor=020604"/>
+<img src="https://img.shields.io/badge/MATLAB-00CC77?style=for-the-badge&logo=mathworks&logoColor=020604"/>
+<img src="https://img.shields.io/badge/LTspice-064E3B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROTEUS-00FF66?style=for-the-badge"/>
 
-\
-
-
----
-
-## 🐺 ENGINEERING PROJECTS
-
-| Project                   | Description                              | Technologies     |
-| ------------------------- | ---------------------------------------- | ---------------- |
-| ☀️ Solar PV Monitoring    | Panel performance and fault monitoring   | Sensors, IoT     |
-| 💡 Smart Street Light     | Automatic lighting and failure detection | ESP32, Sensors   |
-| 🔐 Smart Door Lock        | Smart access control                     | Embedded Systems |
-| 🌙 Automatic Night Lamp   | Light-based LED automation               | LDR, Arduino     |
-| 🛡️ Multi-Sensor Security | Smart monitoring and automation          | ESP32            |
-| ⚡ Waste to Electricity    | Peltier-based energy generation          | Peltier Module   |
+</div>
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 🚀 ENGINEERING PROJECTS
 
-\<div align="center">
+| Project | Description | Technologies |
+|---|---|---|
+| ☀️ Solar PV Monitoring | Panel performance and fault monitoring | Sensors, IoT |
+| 💡 Smart Street Light | Automatic lighting and failure detection | ESP32 |
+| 🔐 Smart Door Lock | Smart access control | Embedded Systems |
+| 🌙 Automatic Night Lamp | Light-based LED automation | LDR, Arduino |
+| 🛡️ Multi-Sensor Security | Smart monitoring and automation | ESP32 |
+| ⚡ Waste to Electricity | Peltier-based energy generation | Peltier |
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=apushpaharini18-cyber&show_icons=true&hide_border=true&bg_color=020617&title_color=00FF99&icon_color=00FF99&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=apushpaharini18-cyber\&show_icons=true\&hide_border=true\&bg_color=020617\&title_color=00FF99\&icon_color=00FF99\&text_color=FFFFFF)" />
+---
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=apushpaharini18-cyber&layout=compact&hide_border=true&bg_color=020617&title_color=00FF99&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=apushpaharini18-cyber\&layout=compact\&hide_border=true\&bg_color=020617\&title_color=00FF99\&text_color=FFFFFF)" />
+## 📊 GITHUB PERFORMANCE
 
-\<img width="80%" src="[https://streak-stats.demolab.com/?user=apushpaharini18-cyber&hide_border=true&background=020617&ring=00FF99&fire=00FF99&currStreakLabel=00FF99&sideLabels=00FF99&dates=FFFFFF](https://streak-stats.demolab.com/?user=apushpaharini18-cyber\&hide_border=true\&background=020617\&ring=00FF99\&fire=00FF99\&currStreakLabel=00FF99\&sideLabels=00FF99\&dates=FFFFFF)" />
+<div align="center">
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=apushpaharini18-cyber&show_icons=true&hide_border=true&bg_color=020604&title_color=00FF66&icon_color=00FF66&text_color=E5FFF0"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apushpaharini18-cyber&layout=compact&hide_border=true&bg_color=020604&title_color=00FF66&text_color=E5FFF0"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com/?user=apushpaharini18-cyber&hide_border=true&background=020604&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&sideLabels=9AFFBD&dates=FFFFFF"/>
+
+</div>
 
 ---
 
@@ -89,41 +117,42 @@ Third-Year Undergraduate Student
 - ⚡ Electrical Power Systems
 - 🔌 Embedded Systems
 - 🌐 Internet of Things
-- 💻 Programming and Software Development
+- 💻 Programming
 - 🤖 Smart Automation
 
 ---
 
 ## 🌱 CURRENT LEARNING GOALS
 
-| Learning Area | Goal                             |
-| ------------- | -------------------------------- |
-| C Programming | Strong programming fundamentals  |
-| Embedded C    | Embedded application development |
-| IoT           | Smart connected systems          |
-| PCB Design    | Circuit design skills            |
-| Japanese      | JLPT N2                          |
-| Engineering   | Industry-ready technical skills  |
+| Learning Area | Goal |
+|---|---|
+| C Programming | Strong programming fundamentals |
+| Embedded C | Embedded application development |
+| IoT | Smart connected systems |
+| PCB Design | Circuit design skills |
+| Japanese | JLPT N2 |
+| Engineering | Industry-ready technical skills |
 
 ---
 
 ## 🌐 CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/apushpaharini18-cyber](https://github.com/apushpaharini18-cyber)"> \<img src="[https://img.shields.io/badge/GitHub-00A86B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-00A86B?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/apushpaharini18-cyber">
+<img src="https://img.shields.io/badge/GITHUB-00FF66?style=for-the-badge&logo=github&logoColor=020604"/>
+</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-064E3B?style=for-the-badge&logo=linkedin&logoColor=00FF99](https://img.shields.io/badge/LinkedIn-064E3B?style=for-the-badge\&logo=linkedin\&logoColor=00FF99)" /> \</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-00CC77?style=for-the-badge&logo=linkedin&logoColor=020604"/>
+</a>
 
-\</div>
+<br/><br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=20&duration=1800&pause=700&color=00FF66&center=true&vCenter=true&width=650&lines=STAY+FOCUSED+%E2%9A%A1;STAY+POWERFUL+%F0%9F%90%BA;KEEP+INNOVATING+%F0%9F%92%9A"/>
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF66&height=3&section=footer" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1800&pause=500&color=00FF99&center=true&vCenter=true&width=700&lines=%F0%9F%90%BA+KEEP+LEARNING;%E2%9A%A1+KEEP+BUILDING;%F0%9F%92%9A+KEEP+INNOVATING;%F0%9F%94%A5+STAY+POWERFUL](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=1800\&pause=500\&color=00FF99\&center=true\&vCenter=true\&width=700\&lines=%F0%9F%90%BA+KEEP+LEARNING;%E2%9A%A1+KEEP+BUILDING;%F0%9F%92%9A+KEEP+INNOVATING;%F0%9F%94%A5+STAY+POWERFUL)" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=020604&height=75&section=footer&text=ENGINEER%20YOUR%20OWN%20FUTURE&fontSize=20&fontColor=00FF66"/>
 
-### 💚 THANK YOU FOR VISITING MY PROFILE!
-
-\</div>
-
+</div>
